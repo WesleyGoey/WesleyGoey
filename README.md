@@ -19,7 +19,10 @@ I enjoy working in collaborative teams on hands-on projects, where I usually tak
 ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=flat&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=flat&logo=node.js&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23000000.svg?style=flat&logo=express&logoColor=white) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=flat&logo=laravel&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=flat&logo=php&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB) ![Vue.js](https://img.shields.io/badge/vuejs-%2335495e.svg?style=flat&logo=vuedotjs&logoColor=%234FC08D) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=flat&logo=tailwind-css&logoColor=white)
 
 **Data and AI**
-![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![Jupyter](https://img.shields.io/badge/jupyter-%23FA0F00.svg?style=flat&logo=jupyter&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=flat&logo=numpy&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=flat&logo=scikit-learn&logoColor=white)
+![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![Jupyter](https://img.shields.io/badge/jupyter-%23FA0F00.svg?style=flat&logo=jupyter&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=flat&logo=numpy&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=flat&logo=scikit-learn&logoColor=white) ![Google Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=flat&logo=googlegemini&logoColor=white)
+
+**Game Development**
+![Unity](https://img.shields.io/badge/Unity-%23000000.svg?style=flat&logo=unity&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=flat&logo=csharp&logoColor=white) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=flat&logo=blender&logoColor=white)
 
 **Databases**
 ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=flat&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat&logo=mysql&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=flat&logo=Prisma&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=flat&logo=firebase&logoColor=ffcd34) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white)
@@ -38,16 +41,22 @@ I enjoy working in collaborative teams on hands-on projects, where I usually tak
 | [LeapPlan](https://github.com/WesleyGoey/LeapPlan) | Travel planner for iPhone and Apple Watch: generated day-by-day itineraries, MapKit routes, and an AI travel chatbot | Swift, SwiftUI, Firebase, Foursquare, Groq |
 | [RecipeVault](https://github.com/WesleyGoey/RecipeVault) | iOS recipe app that combines TheMealDB with your own recipes and shareable collections | Swift, SwiftUI, Firebase |
 | [MedCare](https://github.com/WesleyGoey/MedCare_Frontend) | Android medication reminder with lock-screen alarms, adherence stats, and low-stock alerts, plus its [REST API](https://github.com/WesleyGoey/MedCare_Backend) | Kotlin, Jetpack Compose, Express, Prisma, PostgreSQL |
-| [WearWhat](https://github.com/WesleyGoey/WearWhat) 🚧 | Wardrobe and outfit planner: photograph your clothes, build outfits, and plan them on a calendar (MVP in progress) | Flutter, Dart, Supabase |
+| [WearWhat](https://github.com/WesleyGoey/WearWhat) 🚧 | Wardrobe and outfit planner with AI: Gemini recognizes clothes from photos and detects skin tone, outfits get a match score and fit the local weather (in progress) | Flutter, Supabase, Gemini, OpenWeather |
 
 ### 🌐 Web
 
 | Project | What it does | Built with |
 | --- | --- | --- |
+| [Venditores](https://github.com/WesleyGoey/Venditores) | Event vendor procurement: Gemini reads proposal PDFs, splits the budget, finds vendors online, and scores quotes, with vendor accounts and admin approval · [Live site](https://venditores.fsd.my.id) | Laravel, React, TypeScript, Supabase, Gemini |
 | [NUCO](https://github.com/WesleyGoey/NUCO) | Restaurant POS with views for owner, waiter, chef, and cashier, recipe-based stock deduction, and Midtrans payments | Laravel, MySQL, Midtrans, Docker |
 | [Chimimi](https://github.com/WesleyGoey/Chimimi) | Online store for a local risoles brand with cart, checkout, reviews, and an admin panel | Laravel, MySQL, Tailwind CSS |
 | [SmashZone](https://github.com/WesleyGoey/SmashZone) | Badminton court booking with overlap checks and admin payment confirmation | PHP, MySQL, Tailwind CSS |
-| [Venditores](https://github.com/WesleyGoey/Venditores) 🚧 | Event vendor procurement: Gemini reads proposal PDFs, splits the budget, finds vendors online, and scores quotes · [Live site](https://venditores.fsd.my.id) (in progress) | Laravel, React, TypeScript, Supabase, Gemini |
+
+### 🎮 Game Development
+
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [KALI: Indonesian River Sweeper](https://github.com/Gee123a/kali-river-sweeper) | First-person river cleanup game: scoop and sort trash, upgrade tools, and stop the river from flooding. I led the environment and shaders | Unity (URP), C#, Blender, HLSL |
 
 ### 📊 Data and AI
 
