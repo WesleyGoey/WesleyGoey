@@ -42,6 +42,7 @@ I enjoy working in collaborative teams on hands-on projects, where I usually tak
 | [RecipeVault](https://github.com/WesleyGoey/RecipeVault) | iOS recipe app that combines TheMealDB with your own recipes and shareable collections | Swift, SwiftUI, Firebase |
 | [MedCare](https://github.com/WesleyGoey/MedCare_Frontend) | Android medication reminder with lock-screen alarms, adherence stats, and low-stock alerts, plus its [REST API](https://github.com/WesleyGoey/MedCare_Backend) | Kotlin, Jetpack Compose, Express, Prisma, PostgreSQL |
 | [WearWhat](https://github.com/WesleyGoey/WearWhat) 🚧 | Wardrobe and outfit planner with AI: Gemini recognizes clothes from photos and detects skin tone, outfits get a match score and fit the local weather (in progress) | Flutter, Supabase, Gemini, OpenWeather |
+| [MBG Map Batch GO](https://github.com/Gee123a/MBG-Map-Batch-GO) 🚧 | AI planner for school meal kitchens: cooking batches and delivery routes with k-means, simulated annealing, and a Bayesian network for food risk. I build the app screens (team project, in progress) | Flutter, Dart, OpenStreetMap |
 
 ### 🌐 Web
 
